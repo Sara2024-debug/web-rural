@@ -1,0 +1,94 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sitio web rural</title>
+
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <header class="encabezado">
+      <h1>Mi primer sitio web rural</h1>
+      <p>Noticias, comunidad y contacto para nuestra vereda</p>
+    </header>
+
+    <nav class="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#noticias">Noticias</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main class="contenedor">
+      <section id="inicio" class="tarjeta">
+        <h2>Bienvenidos</h2>
+        <p id="mensajeBienvenida">
+          Aquí conocerás información importante sobre nuestra comunidad rural.
+        </p>
+
+        <button id="btnBienvenida">Mostrar saludo</button>
+      </section>
+
+      <section id="noticias" class="tarjeta">
+        <h2>Noticias de la comunidad</h2>
+
+        <article class="noticia">
+          <h3>Feria agrícola comunitaria</h3>
+          <p>
+            Este sábado se realizará una feria agrícola donde los productores
+            locales podrán mostrar sus cultivos y productos.
+          </p>
+        </article>
+
+        <article class="noticia">
+          <h3>Jornada de limpieza de la quebrada</h3>
+          <p>
+            Los estudiantes y familias de la vereda participarán en una jornada
+            de cuidado ambiental para proteger nuestras fuentes de agua.
+          </p>
+        </article>
+
+        <article class="noticia">
+          <h3>Taller de tecnología rural</h3>
+          <p>
+            Se realizará un encuentro para aprender cómo usar herramientas
+            digitales en proyectos escolares y comunitarios.
+          </p>
+        </article>
+      </section>
+
+      <section id="contacto" class="tarjeta">
+        <h2>Formulario de contacto</h2>
+
+        <form id="formularioContacto">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" placeholder="Escribe tu nombre" />
+
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" placeholder="Escribe tu correo" />
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea
+            id="mensaje"
+            rows="5"
+            placeholder="Escribe tu mensaje"
+          ></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+
+        <p id="respuestaFormulario"></p>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>Proyecto académico - Sitio web rural</p>
+    </footer>
+
+    <script src="funciones.js"></script>
+  </body>
+</html>
